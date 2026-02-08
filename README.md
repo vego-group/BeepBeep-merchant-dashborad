@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
@@ -38,3 +39,6 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 # BeepBeep-merchant-dashborad
 
+=======
+# BeepBeep-merchant-dashborad
+>>>>>>> d4cd5da4babc8b031a98d19b71a4294428deeee7
